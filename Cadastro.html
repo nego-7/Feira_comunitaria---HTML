@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+     <header>
+        <h1> Loja</h1> <!-- titulo-->
+        <nav>
+            <ul><!-- cria uma lista desordenada e menu -->
+                <li><a href="../index.html">Início</a> </li> <!-- criar item de lista-->
+                <li><a href="./pages/Produtos.html">Produtos</a> </li>
+                <li><a href="./pages/Eventos.html">Eventos</a> </li>
+                <li><a href="./Cadastro.html">Cadastro</a> </li>
+                <li><a href="./pages/Mapa.html">Mapa</a> </li>
+                
+                
+            </ul>
+        </nav>
+
+    </header>     <!-- Fim do header-->
+
+    <main> <!-- Inicio do main-->
+      <section>
+        <form action="">
+            <fieldset><!-- cria um agrupamento com borda -->
+                <legend> Dados Pessoais</legend> <!-- Cria uma legenda para o agrupamento-->
+            <label for="nome">Nome:</label> <!-- rotulo para identificar-->
+            <input type="text" id="nome"><br><br> <!-- Irá aparecer o campo para inserir dados // id é para gerar um id unico para o label-->
+            <label for="E-mail">E-mail:</label>
+            <input type="e-mail" id="E-mail"><br><br>
+            <label for="Senha">Senha:</label>
+            <input type="password" id="Senha"><br><br>
+            <label for="Idade">Idade:</label>
+            <input type="number" id="Idade"> 
+            <label for="dn">Data Nascimento:</label> <!-- rotulo para identificar-->
+            <input type="date" id="dn"><br><br>
+            
+            <label for="cpf">CPF:</label> <!-- rotulo para identificar-->
+            <input type="number" id="cpf"><br><br>
+            <select>
+                 <label for="nat">Naturalidade</label>
+                <input type="nat" id="nat"><br><br>
+                <option value="">Escolha o Estado</option>
+                <option value="">AM</option>
+                <option value="">PA</option>
+                <option value="">CE</option>
+                <option value="">SP</option>
+                <option value="">RJ</option>
+            </select>
+            </fieldset>
+            
+            <Fieldset>
+                <legend>Contato</legend>
+                <label for="fone">Telefone</label>
+                <input type="tel" id="fone"><br><br>
+                <label for="e-mail">E-mail</label>
+                <input type="E-mail" id="e-mail"><br><br>
+                <label for="social">Rede social</label>
+                <input type="text" id="social">
+            </Fieldset>
+            <button>Enviar</button>
+            <button type="reset">Limpar</button>
+        </form>
+      </section>
+
+    </main> <!-- fim da main-->
+
+
+    <footer> <!-- Inicio do footer-->
+        <h4> &copy; Todos os direitos reservados a Loja</h4>
+    </footer> <!-- fim do footer-->
+</body>
+</html>
